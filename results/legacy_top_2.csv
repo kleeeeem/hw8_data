@@ -1,0 +1,11 @@
+stack_size,stack,vacancy_count,salary_count,median_salary_net
+2,docker + python,16,16,95000.0
+2,git + python,16,16,95000.0
+2,postgresql + python,15,15,100000.0
+2,django framework + python,13,13,90000.0
+2,docker + postgresql,10,10,90000.0
+2,django framework + postgresql,9,9,100000.0
+2,docker + git,9,9,90000.0
+2,javascript + python,9,9,65000.0
+2,linux + python,9,9,90000.0
+2,celery + python,8,8,95000.0

@@ -1,0 +1,11 @@
+stack_size,stack,vacancy_count,salary_count,median_salary_net
+3,git + linux + python,21,6,
+3,docker + postgresql + python,20,10,
+3,django framework + postgresql + python,15,9,
+3,docker + linux + python,15,5,
+3,git + postgresql + python,15,7,
+3,docker + git + python,14,9,
+3,linux + postgresql + python,13,3,
+3,linux + pytest + python,13,0,
+3,linux + python + rest,12,2,
+3,linux + python + sql,12,1,
