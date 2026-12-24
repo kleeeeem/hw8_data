@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+data/vacancies.jsonl
+data/selected_vacancies.csv
+data/selection_metrics.json

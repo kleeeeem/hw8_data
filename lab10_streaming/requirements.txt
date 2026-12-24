@@ -1,0 +1,4 @@
+pyiceberg[pyarrow,sql-sqlite]==0.9.1
+pandas==2.2.3
+pyarrow==18.1.0
+kafka-python==2.2.15
