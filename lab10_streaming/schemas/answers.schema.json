@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kafka model answer message",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["vacancy_id", "grade", "work_format", "model", "answered_at"],
+  "properties": {
+    "vacancy_id": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2147483647
+    },
+    "grade": {
+      "type": "string",
+      "enum": ["junior", "middle", "senior", "lead", "unknown"]
+    },
+    "work_format": {
+      "type": "string",
+      "enum": ["офис", "гибрид", "удалённо", "не указано"]
+    },
+    "model": {
+      "type": "string"
+    },
+    "answered_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
