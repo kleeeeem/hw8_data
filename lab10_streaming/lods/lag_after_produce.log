@@ -1,0 +1,3 @@
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+lab10-decision-service vacancies       0          602             750             148             kafka-python-2.2.15-eafa5cbc-ed00-4394-ac4e-d2e16f62ffca /172.23.0.1     kafka-python-2.2.15

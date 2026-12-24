@@ -1,0 +1,28 @@
+{
+  "run_id": "20261220T195746007670Z",
+  "source_table": "hw8.silver",
+  "answers_table": "hw10.answers",
+  "input_count": 150,
+  "eligible_after_dedup": 180,
+  "pause_seconds": 1.0,
+  "active_processing_seconds": 152.227,
+  "wall_clock_seconds": 301.65600000001723,
+  "active_throughput_per_minute": 59.12223192994672,
+  "wall_clock_throughput_per_minute": 29.835309093800507,
+  "lag_after_produce": 148,
+  "lag_after_stop": 75,
+  "lag_after_restart": 0,
+  "failure_test": {
+    "stopped_after": 75,
+    "wait_seconds": 120,
+    "resumed_processed": 75
+  },
+  "integrity": {
+    "answer_count": 150,
+    "missing_count": 0,
+    "extra_count": 0,
+    "duplicate_count": 0,
+    "answers_csv": "C:\\Users\\pklem\\OneDrive\\Рабочий стол\\hw8_data\\lab10_streaming\\data\\answers.csv"
+  },
+  "run_log_dir": "logs\\20261220T195746007670Z"
+}

@@ -1,0 +1,4 @@
+stage,timestamp_utc,group_id,topic,lag
+after_produce,2026-12-20T19:57:51+00:00,lab10-decision-service,vacancies,148
+after_stop,2026-12-20T20:01:08+00:00,lab10-decision-service,vacancies,75
+after_restart,2026-12-20T20:02:47+00:00,lab10-decision-service,vacancies,0

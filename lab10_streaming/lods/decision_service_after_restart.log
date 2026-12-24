@@ -1,0 +1,77 @@
+Consumer group: lab10-decision-service
+processed=1 vacancy_id=106235778 grade=middle work_format=гибрид group_lag=74
+processed=2 vacancy_id=106156640 grade=lead work_format=офис group_lag=73
+processed=3 vacancy_id=98853766 grade=unknown work_format=не указано group_lag=72
+processed=4 vacancy_id=105992545 grade=middle work_format=гибрид group_lag=71
+processed=5 vacancy_id=105688295 grade=senior work_format=гибрид group_lag=70
+processed=6 vacancy_id=105655425 grade=lead work_format=удалённо group_lag=69
+processed=7 vacancy_id=105625714 grade=senior work_format=гибрид group_lag=68
+processed=8 vacancy_id=103899109 grade=middle work_format=не указано group_lag=67
+processed=9 vacancy_id=105522494 grade=unknown work_format=офис group_lag=66
+processed=10 vacancy_id=105069378 grade=unknown work_format=гибрид group_lag=65
+processed=11 vacancy_id=105056911 grade=unknown work_format=удалённо group_lag=64
+processed=12 vacancy_id=104670007 grade=middle work_format=удалённо group_lag=63
+processed=13 vacancy_id=104639953 grade=lead work_format=гибрид group_lag=62
+processed=14 vacancy_id=104638836 grade=middle work_format=удалённо group_lag=61
+processed=15 vacancy_id=104586505 grade=lead work_format=гибрид group_lag=60
+processed=16 vacancy_id=104574356 grade=lead work_format=не указано group_lag=59
+processed=17 vacancy_id=98524154 grade=senior work_format=гибрид group_lag=58
+processed=18 vacancy_id=101922853 grade=unknown work_format=не указано group_lag=57
+processed=19 vacancy_id=98231105 grade=senior work_format=офис group_lag=56
+processed=20 vacancy_id=95997678 grade=senior work_format=удалённо group_lag=55
+processed=21 vacancy_id=97609846 grade=junior work_format=удалённо group_lag=54
+processed=22 vacancy_id=93441792 grade=senior work_format=не указано group_lag=53
+processed=23 vacancy_id=94844479 grade=unknown work_format=гибрид group_lag=52
+processed=24 vacancy_id=94782249 grade=lead work_format=удалённо group_lag=51
+processed=25 vacancy_id=92909794 grade=senior work_format=не указано group_lag=50
+processed=26 vacancy_id=94328700 grade=senior work_format=гибрид group_lag=49
+processed=27 vacancy_id=94328699 grade=senior work_format=гибрид group_lag=48
+processed=28 vacancy_id=94320942 grade=unknown work_format=офис group_lag=47
+processed=29 vacancy_id=94295314 grade=middle work_format=гибрид group_lag=46
+processed=30 vacancy_id=94278458 grade=lead work_format=гибрид group_lag=45
+processed=31 vacancy_id=94248444 grade=middle work_format=гибрид group_lag=44
+processed=32 vacancy_id=92696668 grade=middle work_format=гибрид group_lag=43
+processed=33 vacancy_id=94190156 grade=lead work_format=офис group_lag=42
+processed=34 vacancy_id=94189449 grade=unknown work_format=не указано group_lag=41
+processed=35 vacancy_id=94188347 grade=middle work_format=гибрид group_lag=40
+processed=36 vacancy_id=94181825 grade=senior work_format=гибрид group_lag=39
+processed=37 vacancy_id=87838471 grade=middle work_format=не указано group_lag=38
+processed=38 vacancy_id=94126117 grade=middle work_format=офис group_lag=37
+processed=39 vacancy_id=94107180 grade=lead work_format=офис group_lag=36
+processed=40 vacancy_id=94070026 grade=middle work_format=гибрид group_lag=35
+processed=41 vacancy_id=94013267 grade=senior work_format=удалённо group_lag=34
+processed=42 vacancy_id=94012904 grade=senior work_format=удалённо group_lag=33
+processed=43 vacancy_id=93969272 grade=middle work_format=гибрид group_lag=32
+processed=44 vacancy_id=93913064 grade=senior work_format=удалённо group_lag=31
+processed=45 vacancy_id=93592453 grade=senior work_format=гибрид group_lag=30
+processed=46 vacancy_id=93877410 grade=lead work_format=не указано group_lag=29
+processed=47 vacancy_id=93825278 grade=unknown work_format=удалённо group_lag=28
+processed=48 vacancy_id=93820404 grade=lead work_format=гибрид group_lag=27
+processed=49 vacancy_id=93812844 grade=lead work_format=офис group_lag=26
+processed=50 vacancy_id=93804724 grade=lead work_format=гибрид group_lag=25
+processed=51 vacancy_id=93744508 grade=lead work_format=гибрид group_lag=24
+processed=52 vacancy_id=93725652 grade=junior work_format=удалённо group_lag=23
+processed=53 vacancy_id=93658067 grade=senior work_format=гибрид group_lag=22
+processed=54 vacancy_id=93594343 grade=senior work_format=удалённо group_lag=21
+processed=55 vacancy_id=93292749 grade=unknown work_format=гибрид group_lag=20
+processed=56 vacancy_id=91413450 grade=senior work_format=не указано group_lag=19
+processed=57 vacancy_id=93438576 grade=unknown work_format=удалённо group_lag=18
+processed=58 vacancy_id=93299164 grade=senior work_format=гибрид group_lag=17
+processed=59 vacancy_id=93285528 grade=unknown work_format=не указано group_lag=16
+processed=60 vacancy_id=90676984 grade=middle work_format=гибрид group_lag=15
+processed=61 vacancy_id=93096440 grade=senior work_format=не указано group_lag=14
+processed=62 vacancy_id=93083082 grade=middle work_format=гибрид group_lag=13
+processed=63 vacancy_id=91619553 grade=senior work_format=удалённо group_lag=12
+processed=64 vacancy_id=93000585 grade=unknown work_format=гибрид group_lag=11
+processed=65 vacancy_id=92945966 grade=unknown work_format=офис group_lag=10
+processed=66 vacancy_id=89451807 grade=senior work_format=гибрид group_lag=9
+processed=67 vacancy_id=92905034 grade=unknown work_format=гибрид group_lag=8
+processed=68 vacancy_id=92708318 grade=middle work_format=удалённо group_lag=7
+processed=69 vacancy_id=92128045 grade=unknown work_format=гибрид group_lag=6
+processed=70 vacancy_id=87541302 grade=unknown work_format=гибрид group_lag=5
+processed=71 vacancy_id=92098435 grade=lead work_format=гибрид group_lag=4
+processed=72 vacancy_id=92071111 grade=unknown work_format=удалённо group_lag=3
+processed=73 vacancy_id=91526177 grade=lead work_format=офис group_lag=2
+processed=74 vacancy_id=91928583 grade=lead work_format=не указано group_lag=1
+processed=75 vacancy_id=91923813 grade=senior work_format=удалённо group_lag=0
+{"processed_in_this_process": 75, "active_processing_seconds": 76.135, "run_id": "20261220T195746007670Z", "idle_exit": true}

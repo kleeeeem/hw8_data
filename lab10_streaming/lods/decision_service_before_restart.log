@@ -1,0 +1,77 @@
+Consumer group: lab10-decision-service
+processed=1 vacancy_id=107100600 grade=unknown work_format=гибрид group_lag=149
+processed=2 vacancy_id=106932889 grade=unknown work_format=не указано group_lag=148
+processed=3 vacancy_id=106252385 grade=unknown work_format=офис group_lag=147
+processed=4 vacancy_id=107013325 grade=junior work_format=удалённо group_lag=146
+processed=5 vacancy_id=106922109 grade=senior work_format=гибрид group_lag=145
+processed=6 vacancy_id=106906114 grade=middle work_format=гибрид group_lag=144
+processed=7 vacancy_id=106814132 grade=middle work_format=гибрид group_lag=143
+processed=8 vacancy_id=106811082 grade=middle work_format=гибрид group_lag=142
+processed=9 vacancy_id=106798452 grade=unknown work_format=удалённо group_lag=141
+processed=10 vacancy_id=106792449 grade=lead work_format=гибрид group_lag=140
+processed=11 vacancy_id=106758579 grade=senior work_format=удалённо group_lag=139
+processed=12 vacancy_id=106745103 grade=unknown work_format=удалённо group_lag=138
+processed=13 vacancy_id=106715180 grade=lead work_format=не указано group_lag=137
+processed=14 vacancy_id=106699155 grade=unknown work_format=гибрид group_lag=136
+processed=15 vacancy_id=106667303 grade=senior work_format=офис group_lag=135
+processed=16 vacancy_id=106654675 grade=lead work_format=гибрид group_lag=134
+processed=17 vacancy_id=106644555 grade=senior work_format=удалённо group_lag=133
+processed=18 vacancy_id=106622278 grade=lead work_format=гибрид group_lag=132
+processed=19 vacancy_id=106611060 grade=middle work_format=не указано group_lag=131
+processed=20 vacancy_id=106565782 grade=senior work_format=гибрид group_lag=130
+processed=21 vacancy_id=106548496 grade=lead work_format=не указано group_lag=129
+processed=22 vacancy_id=106529103 grade=middle work_format=гибрид group_lag=128
+processed=23 vacancy_id=106528974 grade=senior work_format=не указано group_lag=127
+processed=24 vacancy_id=106523557 grade=senior work_format=гибрид group_lag=126
+processed=25 vacancy_id=106522964 grade=unknown work_format=гибрид group_lag=125
+processed=26 vacancy_id=106522519 grade=middle work_format=гибрид group_lag=124
+processed=27 vacancy_id=106521579 grade=senior work_format=гибрид group_lag=123
+processed=28 vacancy_id=106520448 grade=senior work_format=удалённо group_lag=122
+processed=29 vacancy_id=106511056 grade=senior work_format=гибрид group_lag=121
+processed=30 vacancy_id=106505642 grade=middle work_format=удалённо group_lag=120
+processed=31 vacancy_id=106505470 grade=middle work_format=офис group_lag=119
+processed=32 vacancy_id=106500408 grade=unknown work_format=удалённо group_lag=118
+processed=33 vacancy_id=106490654 grade=lead work_format=гибрид group_lag=117
+processed=34 vacancy_id=106486168 grade=lead work_format=офис group_lag=116
+processed=35 vacancy_id=106468673 grade=junior work_format=удалённо group_lag=115
+processed=36 vacancy_id=106468642 grade=unknown work_format=гибрид group_lag=114
+processed=37 vacancy_id=106464040 grade=senior work_format=гибрид group_lag=113
+processed=38 vacancy_id=106458970 grade=senior work_format=не указано group_lag=112
+processed=39 vacancy_id=106455568 grade=middle work_format=гибрид group_lag=111
+processed=40 vacancy_id=106450766 grade=unknown work_format=гибрид group_lag=110
+processed=41 vacancy_id=106450498 grade=lead work_format=гибрид group_lag=109
+processed=42 vacancy_id=106412559 grade=lead work_format=гибрид group_lag=108
+processed=43 vacancy_id=106408017 grade=lead work_format=гибрид group_lag=107
+processed=44 vacancy_id=106399133 grade=middle work_format=гибрид group_lag=106
+processed=45 vacancy_id=106394923 grade=lead work_format=гибрид group_lag=105
+processed=46 vacancy_id=106392946 grade=unknown work_format=не указано group_lag=104
+processed=47 vacancy_id=106391736 grade=middle work_format=гибрид group_lag=103
+processed=48 vacancy_id=106380759 grade=lead work_format=гибрид group_lag=102
+processed=49 vacancy_id=106379767 grade=middle work_format=гибрид group_lag=101
+processed=50 vacancy_id=106370430 grade=middle work_format=удалённо group_lag=100
+processed=51 vacancy_id=106367079 grade=middle work_format=не указано group_lag=99
+processed=52 vacancy_id=100509575 grade=lead work_format=гибрид group_lag=98
+processed=53 vacancy_id=106354654 grade=lead work_format=удалённо group_lag=97
+processed=54 vacancy_id=106353307 grade=lead work_format=гибрид group_lag=96
+processed=55 vacancy_id=106353058 grade=lead work_format=гибрид group_lag=95
+processed=56 vacancy_id=106352642 grade=lead work_format=удалённо group_lag=94
+processed=57 vacancy_id=106344530 grade=senior work_format=гибрид group_lag=93
+processed=58 vacancy_id=106344266 grade=lead work_format=гибрид group_lag=92
+processed=59 vacancy_id=106323225 grade=senior work_format=гибрид group_lag=91
+processed=60 vacancy_id=106319293 grade=unknown work_format=удалённо group_lag=90
+processed=61 vacancy_id=106317939 grade=middle work_format=гибрид group_lag=89
+processed=62 vacancy_id=106315956 grade=lead work_format=офис group_lag=88
+processed=63 vacancy_id=106300487 grade=senior work_format=гибрид group_lag=87
+processed=64 vacancy_id=106263320 grade=senior work_format=гибрид group_lag=86
+processed=65 vacancy_id=103201543 grade=unknown work_format=гибрид group_lag=85
+processed=66 vacancy_id=106275250 grade=lead work_format=гибрид group_lag=84
+processed=67 vacancy_id=106262098 grade=lead work_format=офис group_lag=83
+processed=68 vacancy_id=106262003 grade=senior work_format=гибрид group_lag=82
+processed=69 vacancy_id=106261904 grade=lead work_format=гибрид group_lag=81
+processed=70 vacancy_id=106259233 grade=lead work_format=гибрид group_lag=80
+processed=71 vacancy_id=106256514 grade=lead work_format=гибрид group_lag=79
+processed=72 vacancy_id=106254597 grade=senior work_format=офис group_lag=78
+processed=73 vacancy_id=106247607 grade=lead work_format=гибрид group_lag=77
+processed=74 vacancy_id=106247246 grade=junior work_format=офис group_lag=76
+processed=75 vacancy_id=106246456 grade=lead work_format=гибрид group_lag=75
+holding after exactly 75 messages for the restart test
